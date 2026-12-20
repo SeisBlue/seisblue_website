@@ -425,7 +425,7 @@ p:last-child { margin-bottom: 0; }
 }
 
 /* Alternate section backgrounds so consecutive card-heavy sections read as distinct blocks */
-.flow, .technology, .contact { background: var(--bg-soft); }
+.flow, .technology, .services, .contact { background: var(--bg-soft); }
 
 /* ---------- About ---------- */
 .two-col {
@@ -688,6 +688,7 @@ p:last-child { margin-bottom: 0; }
   gap: 16px;
   margin-top: 48px;
 }
+.usecase-grid--2 { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 860px) { .usecase-grid { grid-template-columns: 1fr; } }
 .usecase-card {
   display: flex;

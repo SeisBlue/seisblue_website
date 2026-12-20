@@ -236,7 +236,104 @@
             </p>
           </article>
         </div>
+      </div>
+    </section>
 
+    <section id="flow" class="section flow">
+      <div class="section__inner">
+        <p class="eyebrow">From signal to application</p>
+        <h2>Three outcomes at three timescales<br/>from continuous waveforms</h2>
+        <p class="section__lead">
+          After phase picking, continuous waveforms follow two paths, one focused on speed and one
+          on completeness. They produce three outcomes at different timescales, each serving a
+          different application.
+        </p>
+
+        <div class="flow-diagram">
+          <div class="flow-trunk">
+            <div class="flow-node flow-node--input">
+              <div class="flow-wave" aria-hidden="true">
+                <svg viewBox="0 0 300 64" preserveAspectRatio="none">
+                  <path class="flow-wave__path flow-wave__path--1" d="M0,34 Q18,8 36,34 T72,34 T108,34 T144,34 T180,34 T216,34 T252,34 T288,34 T324,34" />
+                  <path class="flow-wave__path flow-wave__path--2" d="M0,40 Q18,18 36,40 T72,40 T108,40 T144,40 T180,40 T216,40 T252,40 T288,40 T324,40" />
+                </svg>
+              </div>
+              <h3>Continuous waveform</h3>
+              <p>Raw ground-motion signals transmitted continuously from stations, 7×24.</p>
+            </div>
+            <span class="flow-arrow flow-arrow--down" aria-hidden="true">→</span>
+            <div class="flow-node">
+              <span class="flow-scale">Seconds</span>
+              <h3>Phase picking</h3>
+              <p>Deep learning identifies P- and S-wave arrival times in noisy data, the basis for every later decision.</p>
+              <a class="flow-system" href="/en/#live">Real-time monitoring →</a>
+            </div>
+          </div>
+
+          <div class="flow-fork" aria-hidden="true">
+            <svg viewBox="0 0 100 240" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="forkGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#4ea7ff" />
+                  <stop offset="1" stop-color="#7be0ff" />
+                </linearGradient>
+              </defs>
+              <path class="flow-fork__line" d="M0,176 C52,176 50,52 100,52" />
+              <path class="flow-fork__line" d="M0,176 C52,176 60,190 100,190" />
+            </svg>
+          </div>
+
+          <div class="flow-branches">
+            <div class="flow-branch flow-branch--a">
+              <div class="flow-node">
+                <span class="flow-scale">Seconds</span>
+                <h3>Earthquake early warning</h3>
+                <p>Arrivals from a few stations are enough to estimate the impact without waiting for a full catalog, providing seconds of response time before strong shaking arrives.</p>
+              </div>
+            </div>
+            <div class="flow-branch flow-branch--b">
+              <div class="flow-node">
+                <span class="flow-scale">Near-real-time</span>
+                <h3>Earthquake catalog</h3>
+                <p>Arrivals from multiple stations are combined to determine each event's location, magnitude, and origin time. The official catalog is produced by analysts through manual picking and location, which also builds up labeled data for AI training.</p>
+              </div>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <div class="flow-node">
+                <span class="flow-scale">Long-term</span>
+                <h3>Background &amp; anomaly</h3>
+                <p>The accumulated catalog establishes background seismicity, and deviations from it indicate subsurface changes that merit further investigation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="eyebrow flow-apps__lead">In the field</p>
+        <div class="usecase-grid">
+          <article class="usecase-card">
+            <p class="usecase-card__scale">Seconds</p>
+            <h3>Automated protection for critical facilities</h3>
+            <p>
+              Those seconds feed into the automated protection or shutdown systems of critical
+              infrastructure, so the alert triggers a response directly.
+            </p>
+          </article>
+          <article class="usecase-card">
+            <p class="usecase-card__scale">Near-real-time</p>
+            <h3>A foundation for monitoring &amp; response</h3>
+            <p>
+              Monitoring networks and disaster-response agencies receive stable, reproducible
+              near-real-time earthquake information as a shared basis for assessment and public reports.
+            </p>
+          </article>
+          <article class="usecase-card">
+            <p class="usecase-card__scale">Long-term</p>
+            <h3>Joint development of anomaly detection</h3>
+            <p>
+              SeisBlue has a strong research foundation in deep learning and aims to develop
+              background and anomaly detection methods jointly, starting from partners' data and applications.
+            </p>
+          </article>
+        </div>
         <a class="article__back" href="/en/">← Back to home</a>
       </div>
     </section>

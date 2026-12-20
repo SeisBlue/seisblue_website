@@ -229,7 +229,103 @@
             </p>
           </article>
         </div>
+      </div>
+    </section>
 
+    <section id="flow" class="section flow">
+      <div class="section__inner">
+        <p class="eyebrow">從訊號到應用 · From signal to application</p>
+        <h2>從連續波形<br/>產出三種時間尺度的成果</h2>
+        <p class="section__lead">
+          連續波形經相位拾取後分為兩條路徑，一條著重時效，一條著重完整，
+          最後形成三種時間尺度不同的成果，分別服務不同的應用場域。
+        </p>
+
+        <div class="flow-diagram">
+          <div class="flow-trunk">
+            <div class="flow-node flow-node--input">
+              <div class="flow-wave" aria-hidden="true">
+                <svg viewBox="0 0 300 64" preserveAspectRatio="none">
+                  <path class="flow-wave__path flow-wave__path--1" d="M0,34 Q18,8 36,34 T72,34 T108,34 T144,34 T180,34 T216,34 T252,34 T288,34 T324,34" />
+                  <path class="flow-wave__path flow-wave__path--2" d="M0,40 Q18,18 36,40 T72,40 T108,40 T144,40 T180,40 T216,40 T252,40 T288,40 T324,40" />
+                </svg>
+              </div>
+              <h3>連續波形</h3>
+              <p>測站全天候持續傳送的原始地動訊號。</p>
+            </div>
+            <span class="flow-arrow flow-arrow--down" aria-hidden="true">→</span>
+            <div class="flow-node">
+              <span class="flow-scale">秒級</span>
+              <h3>相位拾取</h3>
+              <p>以深度學習自雜訊中辨識 P、S 波到時，作為後續所有判斷的基礎。</p>
+              <a class="flow-system" href="/#live">即時監測系統 →</a>
+            </div>
+          </div>
+
+          <div class="flow-fork" aria-hidden="true">
+            <svg viewBox="0 0 100 240" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="forkGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#4ea7ff" />
+                  <stop offset="1" stop-color="#7be0ff" />
+                </linearGradient>
+              </defs>
+              <path class="flow-fork__line" d="M0,176 C52,176 50,52 100,52" />
+              <path class="flow-fork__line" d="M0,176 C52,176 60,190 100,190" />
+            </svg>
+          </div>
+
+          <div class="flow-branches">
+            <div class="flow-branch flow-branch--a">
+              <div class="flow-node">
+                <span class="flow-scale">秒級</span>
+                <h3>地震早期預警</h3>
+                <p>取得數個測站的到時即可估算，無須等待完整目錄，能在強震波抵達前爭取數秒的應變時間。</p>
+              </div>
+            </div>
+            <div class="flow-branch flow-branch--b">
+              <div class="flow-node">
+                <span class="flow-scale">近即時</span>
+                <h3>地震目錄</h3>
+                <p>彙整多站到時，計算每次地震的位置、規模與發生時間。正式目錄由分析人員以人工挑波與定位完成，同時累積 AI 訓練所需的標註資料。</p>
+              </div>
+              <span class="flow-arrow" aria-hidden="true">→</span>
+              <div class="flow-node">
+                <span class="flow-scale">長期</span>
+                <h3>背景與異常</h3>
+                <p>以累積的目錄建立背景地震活動，辨識偏離背景的變化，指出值得進一步調查的地下活動。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="eyebrow flow-apps__lead">應用場域 · In the field</p>
+        <div class="usecase-grid">
+          <article class="usecase-card">
+            <p class="usecase-card__scale">秒級 · Seconds</p>
+            <h3>關鍵設施的自動防護</h3>
+            <p>
+              將這數秒接入關鍵基礎設施的自動防護或停機機制，
+              由警報直接觸發應變動作。
+            </p>
+          </article>
+          <article class="usecase-card">
+            <p class="usecase-card__scale">近即時 · Near-real-time</p>
+            <h3>監測與防災的資訊基礎</h3>
+            <p>
+              為監測網與防災單位提供穩定、可重現的近即時地震資訊，
+              成為後續研判與發布的共同依據。
+            </p>
+          </article>
+          <article class="usecase-card">
+            <p class="usecase-card__scale">長期 · Long-term</p>
+            <h3>背景與異常偵測的合作開發</h3>
+            <p>
+              藍震具備深度學習的研究基礎，
+              希望從合作單位的資料與應用場景出發，共同開發背景與異常偵測方法。
+            </p>
+          </article>
+        </div>
         <a class="article__back" href="/">← 返回首頁</a>
       </div>
     </section>
